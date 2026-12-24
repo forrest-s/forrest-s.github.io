@@ -5,14 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- "npm run build" makes the download, Forrest-Sorensen-Resume.pdf, from this page -->
 <title>Forrest-Sorensen-Resume</title>
+<meta name="description" content="Resume of Forrest Sorensen, software engineer in Central Oregon.">
 <style>
   * { box-sizing: border-box; }
   body { margin: 0; padding: 24px 12px; background: #d9dcdc; color: #1c1c1c;
          font: 11pt/1.4 Arial, Helvetica, sans-serif; }
   .toolbar { max-width: 8.5in; margin: 0 auto 12px; display: flex; justify-content: space-between; align-items: center; }
-  .toolbar a { color: #1c1c1c; }
+  .toolbar a { color: #1c1c1c; transition: background-color .2s, color .2s; }
+  .toolbar a:hover { color: #536c60; }
   .toolbar .download { padding: 10px 16px; border: 0; border-radius: 4px;
            background: #163a37; color: #fff; text-decoration: none; }
+  .toolbar .download:hover { background: #536c60; color: #fff; }
   .sheet { width: 100%; max-width: 8.5in; min-height: 11in; margin: 0 auto; padding: 0.45in 0.6in;
            background: #fff; border-top: 10px solid #163a37; box-shadow: 0 2px 12px rgba(0,0,0,.25);
            font-size: 10pt; line-height: 1.3; }
@@ -28,9 +31,11 @@
   ul { margin: 2px 0 0; padding-left: 17px; }
   li::marker { color: #536c60; }
   .sheet a { color: inherit; }
+  .sheet a:hover { color: #536c60; text-decoration-thickness: 2px; }
   .entry { margin-bottom: 6px; break-inside: avoid; }
   .row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; }
   .row > span, .row > a { color: #4a5a54; }
+  .links { display: flex; flex-wrap: wrap; gap: 0 16px; }
   .awards { display: grid; grid-template-columns: 1fr 1fr; gap: 1px 32px; }
 
   @media (max-width: 600px) { .sheet { padding: 24px 18px; min-height: 0; } .awards { grid-template-columns: 1fr; } }
@@ -62,13 +67,13 @@
     <p><strong>Languages:</strong> JavaScript, Python, SQL, Rust, HTML, CSS</p>
     <p><strong>Frameworks &amp; APIs:</strong> React, Svelte/SvelteKit, Node.js, Express.js, Tailwind CSS, Tokio, REST, WebSockets</p>
     <p><strong>Databases:</strong> PostgreSQL, MongoDB, Neo4j (Cypher), Supabase</p>
-    <p><strong>Cloud &amp; Tools:</strong> Google Cloud, Linux, Docker, Git, GitHub Actions, Vercel, Node-RED</p>
+    <p><strong>Cloud &amp; Tools:</strong> Google Cloud, Linux, Docker, Git, GitHub Actions, Playwright, Vercel, Node-RED</p>
   </section>
 
   <section>
     <h2>Projects</h2>
     <div class="entry">
-      <div class="row"><h3>Rust Chat Server</h3><a href="https://github.com/forrest-s/chat">github.com/forrest-s/chat</a></div>
+      <div class="row"><h3>Rust Chat Server</h3><span class="links"><a href="https://chat.modestmightweb.com">chat.modestmightweb.com</a> <a href="https://github.com/forrest-s/chat">github.com/forrest-s/chat</a></span></div>
       <ul>
         <li>Built a multi-user chat server in Rust with Tokio, plus terminal and browser clients, deployed on Google Cloud</li>
         <li>Designed a length-prefixed JSON protocol over TCP, with WebSocket support for the browser client</li>
@@ -86,10 +91,10 @@
       </ul>
     </div>
     <div class="entry">
-      <div class="row"><h3>Modest Might Web</h3><a href="https://modestmightweb.com">modestmightweb.com</a></div>
+      <div class="row"><h3>Pokédex</h3><span class="links"><a href="https://forrest-s.github.io/pokedex/">forrest-s.github.io/pokedex</a> <a href="https://github.com/forrest-s/pokedex">github.com/forrest-s/pokedex</a></span></div>
       <ul>
-        <li>Built my web business site by customizing CodeStitch components, scoring 100/100 on PageSpeed</li>
-        <li>Built a newsletter and unsubscribe system with Supabase, Mailgun and Vercel serverless functions</li>
+        <li>Built a Pokédex in plain JavaScript, HTML and CSS, with search suggestions, filters and live PokéAPI data</li>
+        <li>Added unit tests and Playwright browser tests that must pass in GitHub Actions before the site publishes</li>
       </ul>
     </div>
   </section>
