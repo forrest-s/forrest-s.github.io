@@ -1,5 +1,4 @@
 <script>
-  import RevealOnScroll from "$lib/utils/RevealOnScroll.svelte";
   import CardContent from "./subcomponents/CardContent.svelte";
 
   export let knowledge;
@@ -16,7 +15,6 @@
   class="backgroundImage h-full md:h-[700px] flex justify-center items-end gutter"
 >
   <div class={divClass}>
-    <RevealOnScroll>
       <div class="py-12 max-w-sm h-full flex flex-col justify-between">
         <CardContent
           align='center'
@@ -26,7 +24,6 @@
           technologies={knowledge.technologies}
         />
       </div>
-    </RevealOnScroll>
   </div>
 </div>
 

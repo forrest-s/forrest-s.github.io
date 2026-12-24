@@ -2,8 +2,8 @@
   import { fly } from "svelte/transition";
   import {base} from '$app/paths'
 
+  import FallingLeaf from "$lib/components/FallingLeaf.svelte";
   import About from "$lib/components/About.svelte";
-  import Gallery from "$lib/components/Gallery.svelte";
   import Knowledge from "$lib/components/Knowledge.svelte";
   import ProjectCard from "$lib/components/ProjectCard.svelte";
 
@@ -11,24 +11,12 @@
 
   let width;
 
-  const scrollToElement = (selector) => {
-    const elementTo = document.querySelector(selector);
-    if (!elementTo) return;
-
-    let position = elementTo.getBoundingClientRect().top;
-    let offset = position + window.scrollY;
-
-    window.scrollTo({
-      top: offset,
-      behavior: "smooth",
-    });
-  };
 </script>
 
 <svelte:window bind:innerWidth={width} />
 
 <!-- Header -->
-<header class="relative min-h-[620px] md:min-h-screen w-full bg-contain bg-no-repeat z-40">
+<header id="top" class="relative min-h-[620px] md:min-h-screen w-full bg-contain bg-no-repeat z-40">
   <img
     src={data.hero.desktopImg}
     class="absolute -z-[100] object-cover w-full h-full"
@@ -40,20 +28,27 @@
       <hr class="border-primaryColor border-4" />
       {data.hero.subTitle}
     </h1>
-    <p class="p-2 rounded bg-backgroundColor text-textColor text-xl md:text-xl lg:text-2xl xl:text-3xl text-center font-fraunces tracking-[0.5rem] font-black">
+    <p class="p-2 rounded bg-backgroundColor text-textColor text-xl md:text-xl lg:text-2xl xl:text-3xl text-center font-fraunces tracking-wide font-black">
       {data.hero.content}
     </p>
-    <div class="z-30 mt-10 lg:mt-16">
+    <div class="z-30 mt-8 flex flex-wrap justify-center gap-4 text-lg font-medium">
       <a
-        href={base}
-        class={`z-30`}
-        on:click|preventDefault={() => scrollToElement("#section1")}
+        href="#section4"
+        class="btn btn-dark rounded-full border-2 border-primaryColor bg-primaryColor py-3 px-7 text-accentColor"
       >
-        <img
-          src="{base}/images/down-arrow-svgrepo-com.svg"
-          alt="Arrow down"
-          class="h-36 lg:h-44 motion-safe:animate-bounce"
-        />
+        View projects
+      </a>
+      <a
+        href="{base}/resume.html"
+        data-sveltekit-reload
+        class="btn btn-light rounded-full border-2 border-primaryColor bg-backgroundColor py-3 px-7 text-textColor"
+      >
+        Resume
+      </a>
+    </div>
+    <div class="z-30 mt-8 lg:mt-12">
+      <a href="#section1" aria-label="Scroll down to About" class="icon-btn block">
+        <FallingLeaf />
       </a>
     </div>
   </div>
@@ -87,9 +82,5 @@
 
 <section id='section4'>
   <ProjectCard projects={data.projects} />
-</section>
-
-<section>
-  <Gallery images={data.gallery} {width} />
 </section>
 

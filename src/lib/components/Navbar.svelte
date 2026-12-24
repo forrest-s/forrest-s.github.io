@@ -4,7 +4,7 @@
 
   // Components
   import Menu from "./Menu.svelte";
-  import Icon from "@iconify/svelte";
+  import Icon from "$lib/components/Icon.svelte";
   import ContactButton from './subcomponents/ContactButton.svelte';
 
   // Variables
@@ -12,18 +12,6 @@
   export let handleMenu;
   export let closeMenu;
 
-  const scrollToElement = (selector) => {
-    const elementTo = document.querySelector(selector);
-    if (!elementTo) return;
-
-    let position = elementTo.getBoundingClientRect().top;
-    let offset = position + window.scrollY;
-
-    window.scrollTo({
-      top: offset,
-      behavior: "smooth",
-    });
-  };
   
 </script>
 
@@ -35,25 +23,26 @@
     <!-- Logo -->
     <div class='flex gap-4 items-center'>
       <img class='w-10 rounded-[50%]' src='{base}/images/profile.jpeg' alt='profile pic' />
-      <a href={base} class="text-[#163A37] font-black text-2xl md:text-4xl tracking-wide">
+      <a href="{base}/#top" class="text-[#163A37] font-black text-2xl md:text-4xl tracking-wide">
         Forrest S
       </a>
     </div>
     <!-- Hamburger -->
-    <!-- svelte-ignore a11y-click-events-have-key-events -->
-    <div
-      class={`transition-all md:hidden ${
+    <button
+      type="button"
+      aria-label="Open menu"
+      class={`icon-btn md:hidden ${
         topNavIsActive === true ? "hamburger-transition noclick" : ""
       }`}
       on:click={() => handleMenu("top")}
     >
-      <Icon icon="ri:git-branch-fill" class={`text-shadowColor text-4xl`} />
-    </div>
+      <Icon icon="menu" class={`text-shadowColor text-4xl`} />
+    </button>
     <ul class="hidden md:flex items-center space-x-5 lg:space-x-10 text-primaryColor font-medium text-lg">
-      <li><a href={base} on:click|preventDefault={() => scrollToElement("#section1")}>About</a></li>
-      <li><a href={base} on:click|preventDefault={() => scrollToElement("#section3")}>Knowledge</a></li>
-      <li><a href={base} on:click|preventDefault={() => scrollToElement("#section4")}>Projects</a></li>
-      <li><a href="{base}/resume.html" data-sveltekit-reload>Resume</a></li>
+      <li><a class="nav-link" href="{base}/#section1">About</a></li>
+      <li><a class="nav-link" href="{base}/#section3">Knowledge</a></li>
+      <li><a class="nav-link" href="{base}/#section4">Projects</a></li>
+      <li><a class="nav-link" href="{base}/resume.html" data-sveltekit-reload>Resume</a></li>
       <ContactButton {closeMenu}/>
     </ul>
   </div>
