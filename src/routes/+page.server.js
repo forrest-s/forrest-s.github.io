@@ -8,7 +8,7 @@ export function load() {
   const hero = {
     title: "Software Engineer",
     subTitle: "Web Developer",
-    content: "I build web apps and the services behind them.",
+    content: "I bring ideas to life through the art of coding.",
     desktopImg: `${base}/images/desktop/bg-1.avif`,
     id: 1
   }

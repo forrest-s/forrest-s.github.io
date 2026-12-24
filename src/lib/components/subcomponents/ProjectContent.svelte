@@ -12,7 +12,7 @@
     <h4 class="text-xl font-fraunces font-black text-project-dark-blue">
       <a href={mainLink} target='_blank' rel="noreferrer" >{project.title}</a>
     </h4>
-    <section class='flex gap-2 justify-center'>
+    <section class='flex flex-wrap gap-2 justify-center'>
       {#each project.technologies as tech}
         <p class="text-xs font-semibold inline-block py-1 px-2 uppercase rounded text-textColor bg-secondaryColor last:mr-0 mr-1">{tech}</p>
       {/each}
