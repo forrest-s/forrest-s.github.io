@@ -8,23 +8,25 @@ export function load() {
   const hero = {
     title: "Software Engineer",
     subTitle: "Web Developer",
-    content: "i bring ideas to life through the art of coding.",
+    content: "I bring ideas to life through the art of coding.",
     desktopImg: `${base}/images/desktop/bg-1.avif`,
     id: 1
   }
 
   const about = [
     {
-      title: "Innovative Solutions",
-      content: "As a web developer with a vast range of experience, I bring a unique perspective to the table. My background includes roles such as a Military Aviation Mechanic, a Warehouse General Mechanic, a Warehouse Production Worker, a Shipping/Receiving Coordinator, and a Construction Project Manager. Through these roles, I've honed my problem-solving skills, attention to detail, and ability to work efficiently in fast-paced environments. This diverse background has given me the ability to adapt quickly to new challenges and has shaped me into a well-rounded developer.",
+      title: "Software Engineer",
+      content: "I'm a software engineer with 18 months of professional experience at CACI, where I built custom data visualizations and data flows for a web app serving multiple customers. My work connected SQL and graph databases to the interfaces people used, including planning and research visualizations for the Department of Defense. I earned my web development certification from V School in 2022, and I'm now pursuing a bachelor's in computer science at OSU-Cascades, expected in 2028. My recent projects include a multi-user chat server in Rust and a Python app that brings together four microservices, one built by me and three by a teammate.",
+      link: `${base}/resume.html`,
       color: "yellow",
       colorTheme: 'blue',
       desktopImg: `${base}/images/desktop/about-1.avif`,
       id: 1
     },
     {
-      title: "Experienced Leadership",
-      content: "My path to tech was not a straight line, but I believe this has given me a well-rounded perspective and a strong work ethic. I understand the importance of clear communication, setting expectations, and meeting deadlines. My experience in project management has also taught me to be proactive and anticipate problems before they occur. I am always looking for ways to improve my skills and stay up-to-date with the latest technologies, which ensures that my clients always receive the best possible service.",
+      title: "Leadership Under Pressure",
+      content: "When your signature decides whether an aircraft is ready to fly, you learn to get the details right. For six years in the Air Force, I led maintenance teams, supervised training and safety programs, and gave final sign-off on grounding conditions. I carried those habits into project management, supervising shipping and receiving, and production work, where I've met or exceeded daily quotas. I set clear expectations, help people learn the job and take responsibility for the result. Software teams need the same things.",
+      link: 'https://www.linkedin.com/in/yulerik-sorensen',
       color: "red",
       colorTheme: 'blue',
       desktopImg: `${base}/images/desktop/about-2.avif`,
@@ -36,29 +38,49 @@ export function load() {
     {
       title: "Front End",
       content:
-        "Looking for a seasoned front-end specialist who can turn your digital dreams into reality? That's where I come in. My proficiency in JavaScript, CSS, and HTML empowers me to architect interfaces that captivate users from the first glance. With React and Svelte in my toolkit, I can develop dynamic web applications that deliver impactful user experiences. My adaptability shines as I harness APIs to enhance functionality, ensure flawless teamwork through Git, and bring real-time magic using WebSockets. Through the fusion of my creative vision and technical prowess, I consistently produce front-end solutions that are not only innovative but also tailored to your unique needs. Let's embark on a journey to elevate your online presence.",
+        "I build responsive interfaces with JavaScript, HTML and CSS, using React, Svelte, SvelteKit and Tailwind. At CACI, I built custom data visualizations and maintained user interfaces backed by microservices and APIs. My projects include React apps with routing, logins and live API data, a Pokedex built with Deno and Fresh, and a browser chat client written in Rust with Leptos. I choose the framework that suits the project, and I use plain HTML and CSS when that's all it needs.",
       colorTheme: "green",
       desktopImg: `${base}/images/desktop/services-1.avif`,
-      technologies: ['Javascript', 'HTML', 'CSS', 'React', 'Svelte', 'JQuery', 'Websockets'],
+      technologies: ['JavaScript', 'HTML', 'CSS', 'React', 'Svelte', 'JQuery', 'Websockets'],
       id: 1
     },
     {
       title: "Back End",
       content:
-        "Ready for a backend revolution? I'm the specialist to lead the way. AJAX/HTTP, SQL, and NoSQL databases are my playground, guaranteeing optimal data management. MongoDB serves as my canvas for scalable and resilient data storage, while Node.js enables me to craft cutting-edge applications. I'm fluent in JSON, streamlining data communication, and I orchestrate flawless deployments with Docker. Partner with me to unlock your backend's full potential and drive your digital success.",
+        "I build APIs and services with Node.js, Express, Python and Rust. I've worked with SQL and graph databases professionally at CACI, and with MongoDB and Mongoose in my own full-stack apps. My networking experience includes REST APIs, HTTP microservices, WebSockets and TCP. For my Rust chat server, I used a custom message protocol over TCP, secured connections with TLS, and deployed it on Google Cloud behind a Caddy reverse proxy.",
       colorTheme: "green",
       desktopImg: `${base}/images/desktop/services-2.avif`,
-      technologies: ['AJAX/HTTP', 'SQL', 'NoSql', 'MongoDB', 'Node.js', 'JSON', 'Docker'],
+      technologies: ['Node.js', 'Express.js', 'Python', 'SQL', 'MongoDB', 'Docker', 'Rust'],
       id: 2
     },
   ];
 
+  // url is the live demo and source is the code. A project can have either or both.
   const projects = [
+    {
+      image: `${base}/images/what-to-wear.png`,
+      source: 'https://github.com/forrest-s/what-to-wear',
+      content:
+        "A Python terminal app that suggests outfits from a live forecast or weather you enter yourself. It uses four HTTP microservices: I built Unit Conversion, and my teammate Daniel built the other three. Each service sits behind its own client, so the app keeps working when one is down.",
+      title: "What To Wear",
+      technologies: ['Python', 'Microservices'],
+      id: 8
+    },
+    {
+      image: `${base}/images/rust-chat.png`,
+      source: 'https://github.com/forrest-s/chat',
+      content:
+        "A multi-user chat server written in Rust, with terminal and browser clients, deployed on Google Cloud. It has chat rooms, private messages, accounts created by invite code, and TLS encryption.",
+      title: "Rust Chat Server",
+      technologies: ['Rust', 'Tokio', 'Leptos', 'Google Cloud'],
+      id: 9
+    },
     {
       image: `${base}/images/lotr-app.png`,
       url: 'https://charactersoflordoftherings.surge.sh/',
+      source: 'https://github.com/yulerik/lotr-characters',
       content:
-        "This full-stack application connects to The-One-API to retrieve character information from the Lord of the Rings franchise. Each card displays detailed character information and, if available, famous movie quotes. The front-end is built using React, while the back-end is powered by Node.js and Express.",
+        "This application connects to The-One-API to retrieve character information from the Lord of the Rings franchise. Each card displays detailed character information and, if available, famous movie quotes. It is built using React and calls the API directly from the browser.",
       title: "Characters of the Lord of the Rings",
       technologies: ['React', 'Surge'],
       id: 1
@@ -66,44 +88,48 @@ export function load() {
     {
       image: `${base}/images/bounty-hunter-app.png`,
       url: 'https://bounty-hunter-db.onrender.com/',
+      source: 'https://github.com/yulerik/bounty-hunter-db',
       content:
         "This is a full-stack application that utilizes a database for storing bounties. Users can add bounties to the database and track their progress. The front-end is built using React, while the back-end is powered by Node.js and Express. The database is managed using MongoDB and Mongoose, which facilitates schema creation.",
       title: "Bounty Hunter",
-      technologies: ['React', 'Express.js', 'Node.js', 'Heroku'],
+      technologies: ['React', 'Express.js', 'Node.js', 'MongoDB', 'Render'],
       id: 2
     },
     {
       image: `${base}/images/books-weve-read.png`,
       url: 'https://books-weve-read.onrender.com/',
+      source: 'https://github.com/yulerik/books-weve-read',
       content:
-        "This web application serves as a book database, allowing users to add books along with their respective authors and genres. Users can either add a new book or explore existing books, genres, and authors. The front-end of the application is built using the React library, with react-router facilitating the routing of different views. The back-end is powered by the Express/Node.js framework, with MongoDB as the database for book storage. The Mongoose library is used for schema creation and object-document mapping. The application also features authentication via token-based encryption. The application is live on the Heroku platform.",
+        "This web application serves as a book database, allowing users to add books along with their respective authors and genres. Users can either add a new book or explore existing books, genres, and authors. The front-end of the application is built using the React library, with react-router facilitating the routing of different views. The back-end is powered by the Express/Node.js framework, with MongoDB as the database for book storage. The Mongoose library is used for schema creation and object-document mapping. The application is hosted on Render.",
       title: "Books We've Read Database",
-      technologies: ['React', 'Express.js', 'Node.js', 'MongoDB', 'Heroku'],
+      technologies: ['React', 'Express.js', 'Node.js', 'MongoDB', 'Render'],
       id: 3
     },
     {
       image: `${base}/images/exercise-tracker.png`,
       url: 'https://exercise-tracker-vbmc.onrender.com/',
+      source: 'https://github.com/yulerik/exercise-tracker',
       content:
-        "The Exercise Tracker application incorporates authentication and login features to enable users to securely track their workouts and participate in the forum. The front-end of the application is built with React, utilizing react-router for effective routing, while the back-end is powered by Node.js and Express. MongoDB serves as the database, with Mongoose supporting schema creation and object-document mapping. The app ensures security through token-based authentication and encryption. Additionally, the application is hosted live on Heroku for easy access.",
+        "The Exercise Tracker application incorporates authentication and login features to enable users to securely track their workouts and participate in the forum. The front-end of the application is built with React, utilizing react-router for effective routing, while the back-end is powered by Node.js and Express. MongoDB serves as the database, with Mongoose supporting schema creation and object-document mapping. The app ensures security through token-based authentication and encryption. Additionally, the application is hosted on Render.",
       title: "Exercise Tracker/Forum",
-      technologies: ['React', 'Express.js', 'Node.js', 'MongoDB', 'Heroku'],
+      technologies: ['React', 'Express.js', 'Node.js', 'MongoDB', 'Render'],
       id: 4
     },
     {
       image: `${base}/images/pokemon.png`,
-      url: 'https://pokemon-fresh.deno.dev',
+      source: 'https://github.com/forrest-s/pokemonFresh',
       content:
-        'This pokemon viewing website is created using newer web technologies, deno and fresh. The pokemon site has a pokedex for viewing your favorite pokemon and their stats/moves. This site also gathers the pokemon informatin from a third party api call. This site is deployed using deno deploy.',
+        'This pokemon viewing website is created using newer web technologies, deno and fresh. The pokemon site has a pokedex for viewing your favorite pokemon and their stats/moves. This site also gathers the pokemon information from a third party api call.',
       title: "Pokedex",
-      technologies: ['Deno', 'Fresh', 'Deno Deploy'],
+      technologies: ['Deno', 'Fresh'],
       id: 5
     },
     {
       image: `${base}/images/lotrSvelte.png`,
       url: 'https://lotr-svelte.vercel.app',
+      source: 'https://github.com/forrest-s/lotrSvelte',
       content:
-        'This is another lord of the rings character viewing website. Instead, I tried diffferent technologies and improved on the design. This lotr character site uses svelte as a compiler and sveltekit as a metaframework deployed on  vercel.',
+        'This is another lord of the rings character viewing website. Instead, I tried different technologies and improved on the design. This lotr character site uses svelte as a compiler and sveltekit as a metaframework deployed on  vercel.',
       title: "Lotr Characters",
       technologies: ['Svelte', 'Sveltekit', 'Vercel'],
       id: 6
@@ -111,9 +137,10 @@ export function load() {
     {
       image: `${base}/images/memory-game.png`,
       url: 'https://basicmemorycardgame.surge.sh/',
-      content: 'Back to the basics with this memory card game. 1-4 players can play a matching memory card game created with Javascript, HTML, and CSS. Deployed using surge.sh.',
+      source: 'https://github.com/forrest-s/memory',
+      content: 'Back to the basics with this memory card game. 1-4 players can play a matching memory card game created with JavaScript, HTML, and CSS. Deployed using surge.sh.',
       title: 'Memory Card Game',
-      technologies: ['Javascript', 'HTML', 'CSS'],
+      technologies: ['JavaScript', 'HTML', 'CSS'],
       id: 7
     }
   ];
@@ -122,25 +149,25 @@ export function load() {
     {
       desktopImagePath: 'https://images.unsplash.com/photo-1673766791276-5f46fd720021?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=885&q=80',
       mobileImagePath: 'https://images.unsplash.com/photo-1673766791276-5f46fd720021?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=885&q=80',
-      alt: 'Milk bottles',
+      alt: 'Autumn trees reflected in a still lake',
       id: 1
     },
     {
       desktopImagePath: 'https://images.unsplash.com/photo-1673560199041-21c35ef9dac1?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80',
       mobileImagePath: 'https://images.unsplash.com/photo-1673560199041-21c35ef9dac1?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80',
-      alt: 'Orange',
+      alt: 'Snowy field in front of a winter forest',
       id: 2
     },
     {
       desktopImagePath: 'https://images.unsplash.com/photo-1673412425052-054cac55e735?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHx0b3BpYy1mZWVkfDY1fDZzTVZqVExTa2VRfHxlbnwwfHx8fA%3D%3D&auto=format&fit=crop&w=600&q=60',
       mobileImagePath: 'https://images.unsplash.com/photo-1673412425052-054cac55e735?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHx0b3BpYy1mZWVkfDY1fDZzTVZqVExTa2VRfHxlbnwwfHx8fA%3D%3D&auto=format&fit=crop&w=600&q=60',
-      alt: 'Cone',
+      alt: 'Snow-capped mountains beyond an evergreen forest under dark clouds',
       id: 3
     },
     {
       desktopImagePath: 'https://images.unsplash.com/photo-1672738575910-821e3289f334?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=880&q=80',
       mobileImagePath: 'https://images.unsplash.com/photo-1672738575910-821e3289f334?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=880&q=80g',
-      alt: 'Sugar cubes',
+      alt: 'Golden trees lit by the sun on a dark hillside',
       id: 4
     },
   ];

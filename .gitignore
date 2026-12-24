@@ -7,3 +7,5 @@ node_modules
 .env.*
 !.env.example
 .vercel
+# generated from static/resume.html on every build
+/static/Forrest-Sorensen-Resume.pdf

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- "npm run build" makes the download, Forrest-Sorensen-Resume.pdf, from this page -->
+<title>Forrest-Sorensen-Resume</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 12px; background: #d9dcdc; color: #1c1c1c;
+         font: 11pt/1.4 Arial, Helvetica, sans-serif; }
+  .toolbar { max-width: 8.5in; margin: 0 auto 12px; display: flex; justify-content: space-between; align-items: center; }
+  .toolbar a { color: #1c1c1c; }
+  .toolbar .download { padding: 10px 16px; border: 0; border-radius: 4px;
+           background: #163a37; color: #fff; text-decoration: none; }
+  .sheet { width: 100%; max-width: 8.5in; min-height: 11in; margin: 0 auto; padding: 0.45in 0.6in;
+           background: #fff; border-top: 10px solid #163a37; box-shadow: 0 2px 12px rgba(0,0,0,.25);
+           font-size: 10pt; line-height: 1.3; }
+  header { padding-bottom: 8px; border-bottom: 2px solid #163a37; }
+  h1 { margin: 0; color: #163a37; font: bold 25pt/1.1 Georgia, "Times New Roman", serif; }
+  .title { margin: 2px 0 6px; color: #536c60; font-size: 12pt; font-weight: bold; }
+  .contact { display: flex; flex-wrap: wrap; gap: 2px 18px; margin: 0; }
+  h2 { margin: 11px 0 5px; padding-bottom: 2px; border-bottom: 1px solid #a5b0af; color: #163a37;
+       font-size: 10.5pt; letter-spacing: 1.5px; text-transform: uppercase; break-after: avoid; }
+  h3 { margin: 0; font-size: 10.5pt; }
+  h3 span { color: #536c60; }
+  p { margin: 2px 0; }
+  ul { margin: 2px 0 0; padding-left: 17px; }
+  li::marker { color: #536c60; }
+  .sheet a { color: inherit; }
+  .entry { margin-bottom: 6px; break-inside: avoid; }
+  .row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; }
+  .row > span, .row > a { color: #4a5a54; }
+  .awards { display: grid; grid-template-columns: 1fr 1fr; gap: 1px 32px; }
+
+  @media (max-width: 600px) { .sheet { padding: 24px 18px; min-height: 0; } .awards { grid-template-columns: 1fr; } }
+
+  /* Zero page margin leaves no room for the browser's date/URL header */
+  @page { size: letter; margin: 0; }
+  @media print {
+    body { padding: 0; background: #fff; }
+    .toolbar { display: none; }
+    .sheet { max-width: none; min-height: 0; padding: 0.3in 0.6in; box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+<div class="toolbar">
+  <a href="/">Back to portfolio</a>
+  <a class="download" href="Forrest-Sorensen-Resume.pdf" download>Download PDF</a>
+</div>
+
+<main class="sheet">
+  <header>
+    <h1>Forrest Sorensen</h1>
+    <p class="title">Software Engineer</p>
+    <p class="contact"><span>Central Oregon</span> <a href="mailto:yulerik.sorensen@gmail.com">yulerik.sorensen@gmail.com</a> <a href="https://github.com/forrest-s">github.com/forrest-s</a> <a href="https://linkedin.com/in/yulerik-sorensen">linkedin.com/in/yulerik-sorensen</a></p>
+  </header>
+
+  <section>
+    <h2>Skills</h2>
+    <p><strong>Languages:</strong> JavaScript, Python, SQL, Rust, HTML, CSS</p>
+    <p><strong>Frameworks &amp; APIs:</strong> React, Svelte/SvelteKit, Node.js, Express.js, Tailwind CSS, Tokio, REST, WebSockets</p>
+    <p><strong>Databases:</strong> PostgreSQL, MongoDB, Neo4j (Cypher), Supabase</p>
+    <p><strong>Cloud &amp; Tools:</strong> Google Cloud, Linux, Docker, Git, GitHub Actions, Vercel, Node-RED</p>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="entry">
+      <div class="row"><h3>Rust Chat Server</h3><a href="https://github.com/forrest-s/chat">github.com/forrest-s/chat</a></div>
+      <ul>
+        <li>Built a multi-user chat server in Rust with Tokio, plus terminal and browser clients, deployed on Google Cloud</li>
+        <li>Designed a length-prefixed JSON protocol over TCP, with WebSocket support for the browser client</li>
+        <li>Secured it with TLS, Argon2 password hashing, invite-only accounts, rate limits and login lockouts</li>
+        <li>Added chat rooms, private messages, guest access and admin tools to invite, kick and ban users</li>
+        <li>Set up GitHub Actions to check formatting, lint and build the code, and to deploy it to the server</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="row"><h3>What To Wear (Python)</h3><a href="https://github.com/forrest-s/what-to-wear">github.com/forrest-s/what-to-wear</a></div>
+      <ul>
+        <li>Built a terminal app that suggests outfits from a live forecast or manually entered weather</li>
+        <li>Integrated four HTTP microservices: one I built and three built by a teammate</li>
+        <li>Isolated each service behind its own client, so the app keeps working when one is down</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="row"><h3>Modest Might Web</h3><a href="https://modestmightweb.com">modestmightweb.com</a></div>
+      <ul>
+        <li>Built my web business site by customizing CodeStitch components, scoring 100/100 on PageSpeed</li>
+        <li>Built a newsletter and unsubscribe system with Supabase, Mailgun and Vercel serverless functions</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <div class="entry">
+      <div class="row"><h3>Software Engineer T1, <span>CACI International</span></h3><span>May 2022 - Oct 2023</span></div>
+      <ul>
+        <li>Built custom visualizations and data flows for a web app serving multiple customers</li>
+        <li>Connected SQL and graph database backends to web visualizations built to customer specifications</li>
+        <li>Created and maintained planning and research visualizations for the Department of Defense</li>
+        <li>Built and maintained user interfaces using open source tools, microservices and APIs</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="row"><h3>Production Worker, <span>Les Schwab Tires</span></h3><span>Jan 2024 - Present</span></div>
+      <ul>
+        <li>Operate specialized retreading machines, cross-trained on multiple stations to improve flexibility and output</li>
+        <li>Inspect, clean and buff casings to ensure proper bonding, and inspect completed tires before delivery</li>
+        <li>Consistently meet or exceed daily production quotas while maintaining strict quality control</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="row"><h3>Aircraft Fuel Systems Craftsman, <span>U.S. Air Force</span></h3><span>Nov 2010 - Nov 2016</span></div>
+      <ul>
+        <li>Red X qualified: final sign-off on grounding conditions of aircraft</li>
+        <li>Led multiple teams on different aircraft daily to minimize aircraft downtime</li>
+        <li>Supervised training, hazardous waste, confined space and flight line safety programs</li>
+      </ul>
+    </div>
+    <p><strong>Earlier roles:</strong> Shipping/Receiving Supervisor, CLS Fabrication (2020 - 2021); Warehouse Worker, Wild Roots Spirits (2019 - 2020); Project Manager, Talmage Construction (2018); Mechanic, PTA Plastics (2017)</p>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="entry">
+      <div class="row"><h3>BS, Computer Science, <span>Oregon State University - Cascades</span></h3><span>Expected June 2028</span></div>
+    </div>
+    <div class="entry">
+      <div class="row"><h3>Web Development Certification, <span>V School</span></h3><span>Feb 2022</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Awards</h2>
+    <div class="awards">
+      <div class="row"><strong>Air Force Commendation Medal</strong> <span>Nov 2016</span></div>
+      <div class="row"><strong>Air Force Achievement Medal</strong> <span>May 2016</span></div>
+      <div class="row"><strong>Maintenance Professional of the Year</strong> <span>Jan 2015</span></div>
+      <div class="row"><strong>Air Force Achievement Medal</strong> <span>Dec 2014</span></div>
+      <div class="row"><strong>Air Force Achievement Medal</strong> <span>Dec 2014</span></div>
+      <div class="row"><strong>Air Force Achievement Medal</strong> <span>Aug 2014</span></div>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

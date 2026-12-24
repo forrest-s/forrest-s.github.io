@@ -29,7 +29,7 @@
   {content}
 </p>
 {#if technologies}
-  <p class='flex justify-center'>
+  <p class='flex flex-wrap justify-center gap-y-1 mt-2'>
     {#each technologies as technology}
     <span class="text-xs font-semibold inline-block py-1 px-2 uppercase rounded text-textColor bg-secondaryColor last:mr-0 mr-1">{technology}</span>
     {/each}

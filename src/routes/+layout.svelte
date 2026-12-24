@@ -60,12 +60,12 @@
       Forrest S
     </div>
     <ul class="flex justify-center items-center gap-6">
-      <li><a href="https://www.linkedin.com/in/yulerik" target="_blank" rel="noreferrer"><Icon icon="mdi:linkedin" class={`text-secondaryColor text-4xl`} /></a></li>
-      <li><a href="https://www.github.com/forrest-s" target="_blank" rel="noreferrer"><Icon icon="mdi:github" class={`text-secondaryColor text-4xl`} /></a></li>
+      <li><a href="https://www.linkedin.com/in/yulerik-sorensen" target="_blank" rel="noreferrer" aria-label="LinkedIn"><Icon icon="mdi:linkedin" class={`text-secondaryColor text-4xl`} /></a></li>
+      <li><a href="https://www.github.com/forrest-s" target="_blank" rel="noreferrer" aria-label="GitHub"><Icon icon="mdi:github" class={`text-secondaryColor text-4xl`} /></a></li>
     </ul>
   </section>
   <form class="flex flex-col p-4 rounded gap-1 text-accentColor bg-primaryColor" action="https://formspree.io/f/xrgvbvqr" method="POST" accept-charset='utf-8' name='simple-contact-form'>
-    <p>Feel free to contact me for any inquires or opportunities.</p>
+    <p>Feel free to contact me for any inquiries or opportunities.</p>
     <label for="full-name" class="text-tertiaryColor">Name</label>
     <input id='full-name' name="name" type="text" class="bg-primaryColor border-b-2 border-black" bind:value={fullName}>
     <label for="email-address" class="text-tertiaryColor">E-mail</label>
