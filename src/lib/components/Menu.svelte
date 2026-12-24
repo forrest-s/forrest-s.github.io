@@ -37,6 +37,9 @@
   <li class="py-4" on:click={closeMenu}>
     <a href={base} on:click|preventDefault={() => scrollToElement("#section4")} class="font-medium text-xl">Projects</a>
   </li>
+  <li class="py-4">
+    <a href="{base}/resume.html" data-sveltekit-reload class="font-medium text-xl">Resume</a>
+  </li>
   <ContactButton {closeMenu} />
   <div on:click={closeMenu} class="absolute top-2 right-2 z-50">
     <Icon icon="bi:x" class="text-backgroundColor text-4xl font-bold z-50" />

@@ -22,9 +22,10 @@
       <CardContent align={width > 768 ? 'left' : ''} title={info.title} content={info.content} theme={info.colorTheme} technologies={false}/>
     <div class="flex flex-col">
       <a
-        href='https://www.linkedin.com/in/yulerik-sorensen'
-        target="_blank"
-        rel="noreferrer"
+        href={info.link}
+        data-sveltekit-reload
+        target={info.link.startsWith('http') ? '_blank' : undefined}
+        rel={info.link.startsWith('http') ? 'noreferrer' : undefined}
         class={`relative block mt-8 text-lg text-project-dark-blue font-fraunces font-black tracking-wider uppercase learn-more after:content-[''] after:block after:w-[155px] after:h-3 after:absolute after:bottom-0 after:right-[50%] after:translate-x-2/4 after:-z-10 after:rounded-full ${width > 768 ? 'text-left pl-[8px] after:left-[0] after:translate-x-0' : 'text-center'}`}
         class:red-after={info.color === "red"}
         class:yellow-after={info.color === "yellow"}>Learn More</a
