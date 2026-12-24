@@ -4,6 +4,11 @@
 @tailwind utilities;
 
 @layer base {
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
   body {
     font-family: 'Barlow', sans-serif;
     font-size: 18px;
@@ -22,5 +27,114 @@
   .gutter {
     padding-right: 20px;
     padding-left: 20px;
+  }
+}
+
+/* Hover and keyboard focus effects for buttons and links */
+.btn {
+  display: inline-block;
+  transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s, color 0.2s;
+}
+.icon-btn,
+.lift {
+  transition: transform 0.2s, box-shadow 0.2s, color 0.2s;
+}
+.nav-link {
+  background: linear-gradient(currentColor, currentColor) left 100% / 0 2px no-repeat;
+  padding-bottom: 3px;
+  transition: background-size 0.25s;
+}
+.text-link {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.2s, text-decoration-thickness 0.2s;
+}
+/* A soft bar under the text that grows into a full button on hover */
+.fill-link {
+  position: relative;
+  isolation: isolate;
+  padding: 12px 32px 16px;
+  transition: color 0.2s, transform 0.2s;
+}
+.fill-link::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0;
+  z-index: -1;
+  height: 8px;
+  border-radius: 28px;
+  background-color: theme(colors[secondaryColor]);
+  transition: height 0.25s, background-color 0.25s;
+}
+.fill-link:active,
+.btn:active,
+.icon-btn:active {
+  transform: scale(0.97);
+}
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline: 3px solid theme(colors[secondaryAccentColor]);
+  outline-offset: 3px;
+}
+footer a:focus-visible,
+footer button:focus-visible {
+  outline-color: theme(colors[accentColor]);
+}
+
+/* Only for devices with a real pointer, so effects don't stick after a tap */
+@media (hover: hover) {
+  .btn:not(:disabled):hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgb(7 41 40 / 0.35);
+  }
+  .btn-dark:not(:disabled):hover {
+    background-color: theme(colors[secondaryAccentColor]);
+    color: #fff;
+  }
+  .btn-light:hover {
+    background-color: theme(colors[primaryColor]);
+    color: theme(colors[accentColor]);
+  }
+  /* the pop-up menu is already dark, so go lighter there */
+  .popup-menu .btn-light:hover {
+    background-color: theme(colors[backgroundColor]);
+    color: theme(colors[textColor]);
+  }
+  .fill-link:hover {
+    color: theme(colors[accentColor]);
+  }
+  .fill-link:hover::after {
+    height: 100%;
+    background-color: theme(colors[primaryColor]);
+  }
+  .icon-btn:hover {
+    transform: scale(1.15);
+  }
+  .lift:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 22px rgb(7 41 40 / 0.3);
+  }
+  .nav-link:hover {
+    background-size: 100% 2px;
+  }
+  .text-link:hover {
+    color: theme(colors[secondaryAccentColor]);
+    text-decoration-thickness: 3px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .btn,
+  .icon-btn,
+  .lift,
+  .fill-link,
+  .fill-link::after,
+  .nav-link {
+    transition: none;
+  }
+  .btn:hover,
+  .icon-btn:hover,
+  .lift:hover {
+    transform: none !important;
   }
 }

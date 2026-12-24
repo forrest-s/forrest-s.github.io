@@ -50,7 +50,7 @@
   <button
     type="submit"
     disabled={status === 'sending'}
-    class="bg-shadowColor rounded p-1 text-center w-3/4 text-accentColor self-center mt-2 hover:bg-tertiaryColor hover:text-shadowColor font-semibold disabled:opacity-60"
+    class="btn btn-dark bg-shadowColor rounded p-1 text-center w-3/4 text-accentColor self-center mt-2 font-semibold disabled:opacity-60"
   >
     {status === 'sending' ? 'Sending...' : 'Submit'}
   </button>
@@ -59,7 +59,7 @@
       Message sent. Thanks for reaching out!
     {:else if status === 'failed'}
       Your message didn't send. Please try again or
-      <a class="underline" href="mailto:yulerik.sorensen@gmail.com">email me directly</a>.
+      <a class="underline hover:no-underline" href="mailto:yulerik.sorensen@gmail.com">email me directly</a>.
     {/if}
   </p>
 </form>

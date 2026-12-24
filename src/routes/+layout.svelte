@@ -14,7 +14,8 @@
   import Navbar from "$lib/components/Navbar.svelte";
   import FloatingMenu from "../lib/components/FloatingMenu.svelte";
   import ContactForm from "$lib/components/ContactForm.svelte";
-  import Icon from "@iconify/svelte";
+  import FooterPhotos from "$lib/components/FooterPhotos.svelte";
+  import Icon from "$lib/components/Icon.svelte";
 
   let topNavIsActive = false;
   let floatingNavIsActive = false;
@@ -51,14 +52,15 @@
 <main class:blur={floatingNavIsActive || topNavIsActive}>
   <slot {topNavIsActive} />
 </main>
-<footer id='footer'class="bg-shadowColor p-2 py-16 flex flex-col md:flex-row gap-8 justify-around items-center">
+<footer id='footer' class="relative isolate bg-shadowColor p-2 py-16 md:py-24 flex flex-col md:flex-row gap-8 justify-around items-center">
+  <FooterPhotos />
   <section>
-    <div class="ml-6 mr-6 mb-2 text-secondaryColor font-black text-2xl md:text-4xl tracking-wide text-center">
+    <div class="ml-6 mr-6 mb-2 text-accentColor font-black text-2xl md:text-4xl tracking-wide text-center">
       Forrest S
     </div>
     <ul class="flex justify-center items-center gap-6">
-      <li><a href="https://www.linkedin.com/in/yulerik-sorensen" target="_blank" rel="noreferrer" aria-label="LinkedIn"><Icon icon="mdi:linkedin" class={`text-secondaryColor text-4xl`} /></a></li>
-      <li><a href="https://www.github.com/forrest-s" target="_blank" rel="noreferrer" aria-label="GitHub"><Icon icon="mdi:github" class={`text-secondaryColor text-4xl`} /></a></li>
+      <li><a href="https://www.linkedin.com/in/yulerik-sorensen" target="_blank" rel="noreferrer" aria-label="LinkedIn" class="icon-btn inline-block"><Icon icon="linkedin" class={`text-accentColor text-4xl`} /></a></li>
+      <li><a href="https://www.github.com/forrest-s" target="_blank" rel="noreferrer" aria-label="GitHub" class="icon-btn inline-block"><Icon icon="github" class={`text-accentColor text-4xl`} /></a></li>
     </ul>
   </section>
   <ContactForm />

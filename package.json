@@ -26,7 +26,6 @@
 	"dependencies": {
 		"@fontsource/barlow": "^4.5.9",
 		"@fontsource/fraunces": "^4.5.11",
-		"@iconify/svelte": "^3.0.1",
 		"@sveltejs/adapter-static": "^2.0.1",
 		"pexels": "^1.4.0"
 	}
