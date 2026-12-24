@@ -6,13 +6,13 @@
 		<link rel="icon" href="./favicon.png" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta http-equiv="content-security-policy" content="">
-		<link href="./_app/immutable/assets/_layout.51d9640b.css" rel="stylesheet">
-		<link rel="preload" as="script" crossorigin="anonymous" href="./_app/immutable/entry/start.92d28da9.mjs">
+		<link href="./_app/immutable/assets/_layout.2d2a1661.css" rel="stylesheet">
+		<link rel="preload" as="script" crossorigin="anonymous" href="./_app/immutable/entry/start.41ee515d.mjs">
 		<link rel="preload" as="script" crossorigin="anonymous" href="./_app/immutable/chunks/index.d103ca8f.mjs">
-		<link rel="preload" as="script" crossorigin="anonymous" href="./_app/immutable/chunks/singletons.989524b3.mjs">
-		<link rel="preload" as="script" crossorigin="anonymous" href="./_app/immutable/chunks/paths.9047e4ce.mjs">
-		<link rel="preload" as="script" crossorigin="anonymous" href="./_app/immutable/entry/app.75ecd156.mjs">
-		<link rel="preload" as="script" crossorigin="anonymous" href="./_app/immutable/entry/_layout.svelte.eb66fc0e.mjs">
+		<link rel="preload" as="script" crossorigin="anonymous" href="./_app/immutable/chunks/singletons.e40d4dab.mjs">
+		<link rel="preload" as="script" crossorigin="anonymous" href="./_app/immutable/chunks/paths.9fff7cb4.mjs">
+		<link rel="preload" as="script" crossorigin="anonymous" href="./_app/immutable/entry/app.a7745060.mjs">
+		<link rel="preload" as="script" crossorigin="anonymous" href="./_app/immutable/entry/_layout.svelte.7d9bb49c.mjs">
 		<link rel="preload" as="script" crossorigin="anonymous" href="./_app/immutable/chunks/index.d734a750.mjs">
 		<link rel="preload" as="script" crossorigin="anonymous" href="./_app/immutable/entry/_layout.js.fb1865a6.mjs">
 		<link rel="preload" as="script" crossorigin="anonymous" href="./_app/immutable/chunks/_layout.da46b06b.mjs">
@@ -46,21 +46,24 @@
     </div>
     <ul class="flex justify-center items-center gap-6"><li><a href="https://www.linkedin.com/in/yulerik-sorensen" target="_blank" rel="noreferrer" aria-label="LinkedIn"></a></li>
       <li><a href="https://www.github.com/forrest-s" target="_blank" rel="noreferrer" aria-label="GitHub"></a></li></ul></section>
-  <form class="flex flex-col p-4 rounded gap-1 text-accentColor bg-primaryColor" action="https://formspree.io/f/xrgvbvqr" method="POST" accept-charset="utf-8" name="simple-contact-form"><p>Feel free to contact me for any inquiries or opportunities.</p>
-    <label for="full-name" class="text-tertiaryColor">Name</label>
-    <input id="full-name" name="name" type="text" class="bg-primaryColor border-b-2 border-black" value="">
-    <label for="email-address" class="text-tertiaryColor">E-mail</label>
-    <input id="email-address" type="email" class="bg-primaryColor border-b-2 border-black" name="_replyto" value="">
-    <label for="message" class="text-tertiaryColor">Message</label>
-    <textarea id="message" name="message" type="text" class="bg-primaryColor border-2 border-black rounded"></textarea>
-    <input type="hidden" name="_subject" id="email-subject" value="Contact Form Submission">
-    <button type="submit" class="bg-shadowColor rounded p-1 text-center w-3/4 text-accentColor self-center mt-2 hover:bg-tertiaryColor hover:text-shadowColor font-semibold">Submit</button></form></footer>
+  <form class="flex flex-col p-4 rounded gap-1 text-accentColor bg-primaryColor md:max-w-md" action="https://formspree.io/f/xrgvbvqr" method="POST" accept-charset="utf-8" name="simple-contact-form"><p>Feel free to contact me for any inquiries or opportunities.</p>
+  <label for="full-name" class="text-secondaryColor">Name</label>
+  <input id="full-name" name="name" type="text" autocomplete="name" required class="bg-primaryColor border-b-2 border-black" value="">
+  <label for="email-address" class="text-secondaryColor">E-mail</label>
+  <input id="email-address" name="email" type="email" autocomplete="email" required class="bg-primaryColor border-b-2 border-black" value="">
+  <label for="message" class="text-secondaryColor">Message</label>
+  <textarea id="message" name="message" rows="4" required class="bg-primaryColor border-2 border-black rounded"></textarea>
+  <input type="hidden" name="subject" value="Portfolio message">
+  
+  <input type="text" name="_gotcha" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <button type="submit"  class="bg-shadowColor rounded p-1 text-center w-3/4 text-accentColor self-center mt-2 hover:bg-tertiaryColor hover:text-shadowColor font-semibold disabled:opacity-60">Submit</button>
+  <p role="status" class="text-center font-semibold min-h-[1.75rem] mt-1"></p></form></footer>
 
 
 			
 			<script>
 				{
-					__sveltekit_yn0xtc = {
+					__sveltekit_1xfyg70 = {
 						env: {},
 						assets: new URL(".", location.href).pathname.replace(/^\/$/, ''),
 						element: document.currentScript.parentElement
@@ -69,10 +72,10 @@
 					const data = [null,null];
 
 					Promise.all([
-						import("./_app/immutable/entry/start.92d28da9.mjs"),
-						import("./_app/immutable/entry/app.75ecd156.mjs")
+						import("./_app/immutable/entry/start.41ee515d.mjs"),
+						import("./_app/immutable/entry/app.a7745060.mjs")
 					]).then(([kit, app]) => {
-						kit.start(app, __sveltekit_yn0xtc.element, {
+						kit.start(app, __sveltekit_1xfyg70.element, {
 							node_ids: [0, 3],
 							data,
 							form: null,

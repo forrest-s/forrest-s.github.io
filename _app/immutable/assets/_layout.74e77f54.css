@@ -596,6 +596,9 @@ video {
 .mr-6 {
   margin-right: 1.5rem;
 }
+.mt-1 {
+  margin-top: 0.25rem;
+}
 .mt-10 {
   margin-top: 2.5rem;
 }
@@ -646,6 +649,9 @@ video {
 }
 .max-h-\[800px\] {
   max-height: 800px;
+}
+.min-h-\[1\.75rem\] {
+  min-height: 1.75rem;
 }
 .min-h-\[620px\] {
   min-height: 620px;
@@ -981,10 +987,6 @@ video {
   --tw-text-opacity: 1;
   color: rgb(7 41 40 / var(--tw-text-opacity));
 }
-.text-tertiaryColor {
-  --tw-text-opacity: 1;
-  color: rgb(122 136 134 / var(--tw-text-opacity));
-}
 .text-textColor {
   --tw-text-opacity: 1;
   color: rgb(24 60 42 / var(--tw-text-opacity));
@@ -1079,6 +1081,9 @@ video {
 .hover\:text-shadowColor:hover {
   --tw-text-opacity: 1;
   color: rgb(7 41 40 / var(--tw-text-opacity));
+}
+.disabled\:opacity-60:disabled {
+  opacity: 0.6;
 }
 @media (prefers-reduced-motion: no-preference) {
 
