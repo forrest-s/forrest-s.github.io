@@ -7,7 +7,7 @@
 		"build": "npm run resume && vite build",
 		"resume": "node scripts/resume-pdf.js",
 		"preview": "vite preview",
-		"deploy": "touch build/.nojekyll && gh-pages -d build -t true",
+		"deploy": "gh-pages -d build -t true",
 		"gh-pages": "npm run build && npm run deploy"
 	},
 	"devDependencies": {
