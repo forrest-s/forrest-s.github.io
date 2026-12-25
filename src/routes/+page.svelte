@@ -1,5 +1,6 @@
 <script>
-  import { fly } from "svelte/transition";
+  import { onMount } from "svelte";
+  import { dev } from "$app/environment";
   import {base} from '$app/paths'
 
   import FallingLeaf from "$lib/components/FallingLeaf.svelte";
@@ -11,6 +12,16 @@
 
   let width;
 
+  // Demos hosted on Render's free plan sleep when idle and are slow to start.
+  // Contact them in the background so they are waking up while people read.
+  onMount(() => {
+    if (dev) return;
+    data.projects
+      .filter((project) => project.url?.includes(".onrender.com"))
+      .forEach((project) => {
+        fetch(project.url, { mode: "no-cors", credentials: "omit", priority: "low" }).catch(() => {});
+      });
+  });
 </script>
 
 <svelte:window bind:innerWidth={width} />
