@@ -73,6 +73,29 @@ export function load() {
       id: 9
     },
     {
+      image: `${base}/images/exercise-tracker.jpg`,
+      url: 'https://exercise-tracker-vbmc.onrender.com/',
+      source: 'https://github.com/forrest-s/exercise-tracker',
+      content:
+        "A full-stack workout logbook that shows what you lifted last time as you log each set. It has progress charts, personal records, templates and a community for sharing workouts, and it opens offline. The front end is React, with a Node.js, Express and MongoDB back end. Tests run on every pull request.",
+      title: "Exercise Tracker",
+      technologies: ['React', 'Tailwind CSS', 'Node.js', 'Express.js', 'MongoDB', 'GitHub Actions'],
+      note: 'Choose "Try the demo" to look around without an account. It may take a minute to start.',
+      featured: true,
+      id: 4
+    },
+    {
+      image: `${base}/images/lotr-library.jpg`,
+      url: 'https://lotr-svelte.vercel.app',
+      source: 'https://github.com/forrest-s/lotrSvelte',
+      content:
+        "Browse over 900 Lord of the Rings characters as books on a library shelf. Search by name, filter by race or first letter, explore the map, and open a book to read about its character. Every page is built ahead of time with data from The One API, so visitors never wait on it. It has unit and browser tests.",
+      title: "The Library of Middle-earth",
+      technologies: ['Svelte', 'SvelteKit', 'Playwright', 'Vitest', 'Vercel'],
+      featured: true,
+      id: 6
+    },
+    {
       image: `${base}/images/what-to-wear.png`,
       source: 'https://github.com/forrest-s/what-to-wear',
       content:
@@ -94,16 +117,14 @@ export function load() {
       id: 5
     },
     {
-      image: `${base}/images/exercise-tracker.png`,
-      url: 'https://exercise-tracker-vbmc.onrender.com/',
-      source: 'https://github.com/yulerik/exercise-tracker',
-      content:
-        "A full-stack app where users log in to track their workouts and take part in a forum. The front end is built with React, and the back end uses Node.js and Express with a MongoDB database. Logins use token-based authentication.",
-      title: "Exercise Tracker/Forum",
-      technologies: ['React', 'Express.js', 'Node.js', 'MongoDB', 'Render'],
-      note: 'The demo may take a minute to start.',
+      image: `${base}/images/just-games.jpg`,
+      url: 'https://forrest-s.github.io/just-games/',
+      source: 'https://github.com/forrest-s/just-games',
+      content: "A growing collection of card and dice games to play in the browser, including Memory, Solitaire, FreeCell and Yacht. Players can choose the color theme, card deck and dice. The games share the same card and dice code, written in plain JavaScript, HTML and CSS.",
+      title: 'Just Games',
+      technologies: ['JavaScript', 'HTML', 'CSS'],
       featured: true,
-      id: 4
+      id: 7
     },
     {
       image: `${base}/images/modest-might-web.jpg`,
@@ -113,16 +134,6 @@ export function load() {
       title: "Modest Might Web",
       technologies: ['JavaScript', 'Supabase', 'Mailgun', 'Vercel'],
       id: 10
-    },
-    {
-      image: `${base}/images/lotrSvelte.png`,
-      url: 'https://lotr-svelte.vercel.app',
-      source: 'https://github.com/forrest-s/lotrSvelte',
-      content:
-        "My second take on a Lord of the Rings character site, rebuilt with Svelte and SvelteKit and an improved design. It gets its character data from The One API and is deployed on Vercel.",
-      title: "LOTR Characters",
-      technologies: ['Svelte', 'SvelteKit', 'Vercel'],
-      id: 6
     },
     {
       image: `${base}/images/lotr-app.png`,
@@ -155,15 +166,6 @@ export function load() {
       technologies: ['React', 'Express.js', 'Node.js', 'MongoDB', 'Render'],
       note: 'The demo may take a minute to start.',
       id: 3
-    },
-    {
-      image: `${base}/images/memory-game.png`,
-      url: 'https://basicmemorycardgame.surge.sh/',
-      source: 'https://github.com/forrest-s/memory',
-      content: 'Back to the basics with this memory card game. 1-4 players can play a matching memory card game created with JavaScript, HTML, and CSS. Deployed using surge.sh.',
-      title: 'Memory Card Game',
-      technologies: ['JavaScript', 'HTML', 'CSS'],
-      id: 7
     }
   ];
 
