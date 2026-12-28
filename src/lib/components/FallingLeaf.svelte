@@ -3,7 +3,7 @@
     <svg class="leaf" viewBox="14 8 72 100">
       <!-- stem up, as if it just dropped from a branch -->
       <g transform="rotate(180 50 58)">
-        <path d="M50 12C79 28 83 60 50 90C17 60 21 28 50 12Z" />
+        <path class="blade" d="M50 12C79 28 83 60 50 90C17 60 21 28 50 12Z" />
         <path d="M50 20V90Q50 98 55 104" />
         <path d="M50 46Q58 42 63 33M50 46Q42 42 37 33" />
         <path d="M50 61Q61 57 68 46M50 61Q39 57 32 46" />
@@ -12,6 +12,7 @@
     </svg>
   </div>
   <svg class="chevron" viewBox="0 0 32 18">
+    <path class="edge" d="M2 2L16 15L30 2" />
     <path d="M2 2L16 15L30 2" />
   </svg>
 </div>
@@ -30,6 +31,14 @@
     stroke-width: 2.5;
     stroke-linecap: round;
     stroke-linejoin: round;
+  }
+  /* Light lines show on the trees, dark green shows on the fog */
+  .blade {
+    fill: #163a37;
+  }
+  .edge {
+    stroke: #163a37;
+    stroke-width: 6;
   }
   .drift {
     position: absolute;
