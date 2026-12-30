@@ -18,12 +18,12 @@
   .toolbar .download:hover { background: #536c60; color: #fff; }
   .sheet { width: 100%; max-width: 8.5in; min-height: 11in; margin: 0 auto; padding: 0.45in 0.6in;
            background: #fff; border-top: 10px solid #163a37; box-shadow: 0 2px 12px rgba(0,0,0,.25);
-           font-size: 10pt; line-height: 1.3; }
+           font-size: 10pt; line-height: 1.25; }
   header { padding-bottom: 8px; border-bottom: 2px solid #163a37; }
   h1 { margin: 0; color: #163a37; font: bold 25pt/1.1 Georgia, "Times New Roman", serif; }
   .title { margin: 2px 0 6px; color: #536c60; font-size: 12pt; font-weight: bold; }
   .contact { display: flex; flex-wrap: wrap; gap: 2px 18px; margin: 0; }
-  h2 { margin: 11px 0 5px; padding-bottom: 2px; border-bottom: 1px solid #a5b0af; color: #163a37;
+  h2 { margin: 8px 0 4px; padding-bottom: 2px; border-bottom: 1px solid #a5b0af; color: #163a37;
        font-size: 10.5pt; letter-spacing: 1.5px; text-transform: uppercase; break-after: avoid; }
   h3 { margin: 0; font-size: 10.5pt; }
   h3 span { color: #536c60; }
@@ -45,7 +45,7 @@
   @media print {
     body { padding: 0; background: #fff; }
     .toolbar { display: none; }
-    .sheet { max-width: none; min-height: 0; padding: 0.3in 0.6in; box-shadow: none; }
+    .sheet { max-width: none; min-height: 0; padding: 0.25in 0.6in; box-shadow: none; }
   }
 </style>
 </head>
@@ -64,7 +64,7 @@
 
   <section>
     <h2>Skills</h2>
-    <p><strong>Languages:</strong> JavaScript, Python, SQL, Rust, HTML, CSS</p>
+    <p><strong>Languages:</strong> JavaScript, TypeScript, Python, SQL, Rust, HTML, CSS</p>
     <p><strong>Frameworks &amp; APIs:</strong> React, Svelte/SvelteKit, Node.js, Express.js, Tailwind CSS, Tokio, REST, WebSockets</p>
     <p><strong>Databases:</strong> PostgreSQL, MongoDB, Neo4j (Cypher), Supabase</p>
     <p><strong>Cloud &amp; Tools:</strong> Google Cloud, Linux, Docker, Git, GitHub Actions, Playwright, Vercel, Node-RED</p>
@@ -83,6 +83,15 @@
       </ul>
     </div>
     <div class="entry">
+      <div class="row"><h3>Just Games</h3><span class="links"><a href="https://forrest-s.github.io/just-games/">forrest-s.github.io/just-games</a> <a href="https://github.com/forrest-s/just-games">github.com/forrest-s/just-games</a></span></div>
+      <ul>
+        <li>Built a site of 21 games in plain JavaScript, with a Node.js, TypeScript and PostgreSQL API on Google Cloud</li>
+        <li>Added online play over WebSockets, with moves checked on the server and games that survive a lost connection</li>
+        <li>Added Google sign-in, leaderboards, and saves that sync between devices without overwriting newer progress</li>
+        <li>Wrote 190+ tests, run by GitHub Actions on every push, and set up daily backups and an hourly uptime check</li>
+      </ul>
+    </div>
+    <div class="entry">
       <div class="row"><h3>Exercise Tracker</h3><span class="links"><a href="https://exercise-tracker-vbmc.onrender.com">exercise-tracker-vbmc.onrender.com</a> <a href="https://github.com/forrest-s/exercise-tracker">github.com/forrest-s/exercise-tracker</a></span></div>
       <ul>
         <li>Built a full-stack workout logbook with React, Node.js, Express and MongoDB, with charts and templates</li>
@@ -93,8 +102,7 @@
     <div class="entry">
       <div class="row"><h3>What To Wear (Python)</h3><a href="https://github.com/forrest-s/what-to-wear">github.com/forrest-s/what-to-wear</a></div>
       <ul>
-        <li>Built a terminal app that suggests outfits from a live forecast or manually entered weather</li>
-        <li>Integrated four HTTP microservices, one I built and three by a teammate, and kept the app working if one is down</li>
+        <li>Built a terminal app that suggests outfits, using four HTTP microservices: one I built and three by a teammate</li>
       </ul>
     </div>
   </section>
@@ -143,11 +151,8 @@
     <h2>Awards</h2>
     <div class="awards">
       <div class="row"><strong>Air Force Commendation Medal</strong> <span>Nov 2016</span></div>
-      <div class="row"><strong>Air Force Achievement Medal</strong> <span>May 2016</span></div>
       <div class="row"><strong>Maintenance Professional of the Year</strong> <span>Jan 2015</span></div>
-      <div class="row"><strong>Air Force Achievement Medal</strong> <span>Dec 2014</span></div>
-      <div class="row"><strong>Air Force Achievement Medal</strong> <span>Dec 2014</span></div>
-      <div class="row"><strong>Air Force Achievement Medal</strong> <span>Aug 2014</span></div>
+      <div class="row"><strong>Air Force Achievement Medal (4)</strong> <span>2014 - 2016</span></div>
     </div>
   </section>
 
