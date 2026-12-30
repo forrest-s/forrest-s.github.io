@@ -16,7 +16,7 @@ export function load() {
   const about = [
     {
       title: "Software Engineer",
-      content: "I'm a software engineer with 18 months of professional experience at CACI, where I built custom data visualizations and data flows for a web app serving multiple customers. My work connected SQL and graph databases to the interfaces people used, including planning and research visualizations for the Department of Defense. I earned my web development certification from V School in 2022, and I'm now pursuing a bachelor's in computer science at OSU-Cascades, expected in 2028. My recent projects include a multi-user chat server in Rust and a Python app that brings together four microservices, one built by me and three by a teammate.",
+      content: "I'm a software engineer with 18 months of professional experience at CACI, where I built custom data visualizations and data flows for a web app serving multiple customers. My work connected SQL and graph databases to the interfaces people used, including planning and research visualizations for the Department of Defense. I earned my web development certification from V School in 2022, and I'm now pursuing a bachelor's in computer science at OSU-Cascades, expected in 2028. My recent projects include a multi-user chat server in Rust, a game site with online play backed by Node.js and PostgreSQL, and a Python app that brings together four microservices, one built by me and three by a teammate.",
       link: `${base}/resume.html`,
       linkText: 'View my resume',
       color: "yellow",
@@ -49,10 +49,10 @@ export function load() {
     {
       title: "Back End",
       content:
-        "I build APIs and services with Node.js, Express, Python and Rust. I've worked with SQL and graph databases professionally at CACI, and with MongoDB and Mongoose in my own full-stack apps. My networking experience includes REST APIs, HTTP microservices, WebSockets and TCP. For my Rust chat server, I used a custom message protocol over TCP, secured connections with TLS, and deployed it on Google Cloud behind a Caddy reverse proxy.",
+        "I build APIs and services with Node.js, TypeScript, Express, Python and Rust. I've worked with SQL and graph databases professionally at CACI, and with PostgreSQL and MongoDB in my own full-stack apps. My networking experience includes REST APIs, HTTP microservices, WebSockets and TCP. For my Rust chat server, I used a custom message protocol over TCP, secured connections with TLS, and deployed it on Google Cloud behind a Caddy reverse proxy.",
       colorTheme: "green",
       desktopImg: `${base}/images/desktop/services-2.avif`,
-      technologies: ['Node.js', 'Express.js', 'Python', 'SQL', 'MongoDB', 'Docker', 'Rust'],
+      technologies: ['Node.js', 'TypeScript', 'Express.js', 'Python', 'PostgreSQL', 'MongoDB', 'Docker', 'Rust'],
       id: 2
     },
   ];
@@ -71,6 +71,18 @@ export function load() {
       note: 'Choose "join as guest" to try the demo.',
       featured: true,
       id: 9
+    },
+    {
+      image: `${base}/images/just-games.jpg`,
+      url: 'https://forrest-s.github.io/just-games/',
+      source: 'https://github.com/forrest-s/just-games',
+      content:
+        "21 card, dice, board and puzzle games, three of them playable online against a friend. The site is plain JavaScript, backed by an API I built with Node.js, TypeScript and PostgreSQL. The server checks every online move and keeps each player's ships hidden. Signed-in players can pick up a game on another device, and games still work when the server is down.",
+      title: 'Just Games',
+      technologies: ['TypeScript', 'Node.js', 'Express.js', 'PostgreSQL', 'WebSockets', 'JavaScript', 'Google Cloud'],
+      note: 'No account needed. To try an online game, open the invite link in a second browser.',
+      featured: true,
+      id: 7
     },
     {
       image: `${base}/images/exercise-tracker.jpg`,
@@ -115,16 +127,6 @@ export function load() {
       technologies: ['JavaScript', 'HTML', 'CSS', 'Playwright', 'GitHub Actions'],
       featured: true,
       id: 5
-    },
-    {
-      image: `${base}/images/just-games.jpg`,
-      url: 'https://forrest-s.github.io/just-games/',
-      source: 'https://github.com/forrest-s/just-games',
-      content: "A growing collection of card and dice games to play in the browser, including Memory, Solitaire, FreeCell and Yacht. Players can choose the color theme, card deck and dice. The games share the same card and dice code, written in plain JavaScript, HTML and CSS.",
-      title: 'Just Games',
-      technologies: ['JavaScript', 'HTML', 'CSS'],
-      featured: true,
-      id: 7
     },
     {
       image: `${base}/images/modest-might-web.jpg`,
